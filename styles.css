@@ -1,0 +1,137 @@
+body {
+    background-color: rgb(25, 178, 216);
+}
+
+#signup-button{
+    display:block;
+    margin-left: auto;
+    color:rgb(229, 255, 0);
+}
+
+#login-button {   
+    display:block; 
+    margin-left: auto;
+    color:rgb(229, 255, 0);
+}
+
+.flex-container{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px
+}
+
+.flex-item{
+    flex: 1 1 200px; /* Grow, Shrink, Basis */
+    margin: 10px;
+    background-color: rgb(255, 166, 0);
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.flexible-image {
+    width: 100%;
+    height: auto;
+}
+
+/* #login-design{
+    
+} */
+
+
+/* Responsive settings for smaller screens */
+
+@media (min-width: 1500px){
+    body {
+        background-color: rgb(11, 164, 149);
+    }
+    p {
+        font-size: 16px;
+    }
+    p.footer-divider{
+        color:rgb(255, 89, 0);
+        font-size: 55px;
+    }
+}
+@media (max-width: 1200px){
+    body {
+        background-color: rgb(184, 122, 23);
+    }
+    p {
+        font-size: 16px;
+    }
+    p.footer-divider{
+        color:rgb(255, 89, 0);
+        font-size: 39px;
+    }
+}
+
+@media (max-width: 500px){
+    body{
+        background-color: black; color: white;
+        font-size: 12px;
+    }
+    p {
+        color: rgb(31, 223, 207);
+    }
+    p.footer-divider{
+        color:rgb(255, 0, 195);
+    }
+}
+@media (max-width: 360px){
+    body{
+        background-color: rgb(238, 40, 40);
+        font-size: 10px;
+    }
+    p {
+        color: pink;
+    }
+    p.footer-divider{
+        color:rgb(255, 0, 195);
+    }
+}
+@media (max-width: 360px){
+    body{
+        background-color: rgb(238, 40, 40);
+        font-size: 10px;
+    }
+    p {
+        color: rgba(194, 167, 17, 0.753);
+    }
+    p.footer-divider{
+        color:rgb(255, 0, 195);
+    }
+}
+@media (max-width: 310px){
+    body{
+        background-color: rgb(42, 170, 74);
+        font-size: 8px;
+    }
+    p {
+        font-size: 12px;
+        color: rgb(164, 72, 192);
+    }
+    p.footer-divider{
+        color:rgb(255, 0, 195);
+    }
+}
+@media (max-width: 250px){
+    body{
+        background-color: rgb(22, 209, 84);
+        font-size: 6px;
+    }
+    p {
+        color: rgb(148, 41, 59);
+    }
+
+     p.footer-divider{
+        color:rgb(255, 0, 195);
+    }
+
+   
+}
+
